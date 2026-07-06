@@ -1,0 +1,151 @@
+Version 1.1.2.1
+    Fixed:
+        - Improve theme scripts
+        
+Version 1.1.2
+    Added:
+		- WP 6.6.1 compatibility
+
+	Fixed:
+        - Improve theme styles & scripts
+        - Update plugins to their latest version
+
+    Changed:
+		- Update demo data
+
+
+Version 1.1.1
+	Added:
+		- WP 6.5.5 compatibility
+
+	Fixed:
+		- Update plugins to their latest versions
+
+	Changed:
+		- Update demo data
+
+	Removed:
+		- elegro Crypto Payment plugin
+
+Version 1.1.0
+    Added:
+        - WP 6.4.3 compatibility
+        - QuickCal plugin
+        - Compatibility with The GDPR Framework plugin
+
+    Fixed:
+        - Improve theme styles
+        - Update plugins to their latest version
+        - Scripts libraries are updated
+
+    Changed:
+        - Update demo data
+    
+    Removed:
+        - Booked Appointments plugin
+        - Cookie Information plugin
+
+Version 1.0.11
+    Added:
+        - WP 6.4 compatibility
+        - Twitter (x) icons
+
+    Fixed:
+        - Improve theme styles
+        - Update plugins to their latest version
+        - Scripts libraries are updated
+
+Version 1.0.10
+    Added:
+        - WP 6.3.1 compatibility
+    	- TikTok Icons
+	    - Compatibility with QuickCal plugin
+
+    Fixed:
+        - Improve theme styles
+        - Update plugins to their latest version
+        - Scripts libraries are updated
+
+    Changed:
+        - Update demo data
+
+Version 1.0.9
+	Fixed:
+        - Import Essential Grid 3.0.17+ plugin
+        - Update plugins to their latest versions
+
+Version 1.0.8
+    Added:
+        - Compatibility with WP 6.1.1
+
+    Fixed:
+        - Update plugins to their latest versions
+        - Improve theme styles
+
+Version 1.0.7
+    Added:
+        - Compatibility with WP 6.0.2
+
+    Fixed:
+        - Update plugins to their latest versions
+        - Improve theme styles
+
+Version 1.0.6
+    Fixed:
+        - Update plugins to their latest versions
+        - Improve theme styles
+
+    Changed:
+        - Update demo data
+
+Version 1.0.5
+    Added:
+        - Compatibility with WP 5.9
+
+    Fixed:
+        - Update plugins to their latest versions
+        - Improve theme styles
+
+Version 1.0.4
+    Added:
+        - WP 5.8 compatibility
+        - PHP 8.0 compatibility
+
+    Fixed:
+        - Improve theme styles
+        - Update plugins to their latest versions
+
+    Changed:
+        - Update demo data
+
+Version 1.0.3
+    Added:
+        - WP 5.6.1 compatibility
+        - PHP 7.4 compatibility
+        - elegro Crypto Payment plugin
+        - ThemeREX Updater plugin
+
+    Fixed:
+        - Improve theme styles
+        - Update plugins to their latest versions
+
+    Changed:
+        - Update demo data
+
+Version 1.0.2
+    - ThemeREX Addons vulnerability fixed
+
+Version 1.0.1
+    Added:
+       - WooCommerce plugin compatibility
+
+    Fixed:
+        - Improve WordPress 5.2.3 compatibility
+        - Update plugins to their latest versions
+
+    Changed:
+        - Update demo data
+
+Version 1.0
+    - Release
+    

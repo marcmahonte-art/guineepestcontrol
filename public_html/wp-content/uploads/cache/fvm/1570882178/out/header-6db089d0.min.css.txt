@@ -1,0 +1,23 @@
+PROCESSED on Sat, 12 Oct 2019 12:09:57 +0000
+/wp-includes/css/dist/block-library/style.min.css
+/wp-content/plugins/woocommerce/packages/woocommerce-blocks/build/style.css
+/wp-content/plugins/booked/assets/css/icons.css
+/wp-content/plugins/booked/assets/js/tooltipster/css/tooltipster.css
+/wp-content/plugins/booked/assets/js/tooltipster/css/themes/tooltipster-light.css
+/wp-content/plugins/booked/assets/css/animations.css
+/wp-content/plugins/booked/assets/css/styles.css
+/wp-content/plugins/booked/assets/css/responsive.css
+/wp-content/plugins/contact-form-7/includes/css/styles.css
+/wp-content/plugins/custom-facebook-feed/css/cff-style.css
+//maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css
+/wp-content/plugins/devvn-image-hotspot/frontend/css/ihotspot.min.css
+/wp-content/plugins/essential-grid/public/assets/css/settings.css
+/wp-content/plugins/essential-grid/public/assets/font/fontello/css/fontello.css
+/wp-content/plugins/revslider/public/assets/css/rs6.css
+/wp-content/plugins/trx_addons/css/font-icons/css/trx_addons_icons.css
+/wp-content/plugins/trx_addons/js/swiper/swiper.min.css
+/wp-content/plugins/trx_addons/js/magnific/magnific-popup.min.css
+/wp-content/plugins/trx_addons/css/__styles.css
+/wp-content/plugins/trx_addons/css/trx_addons.animation.css
+/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css
+PROCESSED from http://bugster.themerex.net/

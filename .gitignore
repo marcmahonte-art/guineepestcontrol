@@ -1,0 +1,14 @@
+# Ignore WordPress configuration file (contains database credentials)
+public_html/wp-config.php
+
+# Ignore error logs
+error_log
+public_html/error_log
+wp-content/debug.log
+
+# Ignore OS-specific files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store

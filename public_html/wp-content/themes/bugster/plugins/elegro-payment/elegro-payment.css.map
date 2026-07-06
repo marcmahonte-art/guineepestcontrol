@@ -1,0 +1,7 @@
+{
+"version": 3,
+"mappings": "AACA;wBACyB;EACxB,OAAO,EAAE,MAAM;;AAEhB;yDAC0D;EACzD,OAAO,EAAE,GAAG",
+"sources": ["elegro-payment.scss"],
+"names": [],
+"file": "elegro-payment.css"
+}

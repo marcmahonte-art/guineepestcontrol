@@ -1,0 +1,16 @@
+.wpcf7-not-valid + span.wpcf7-not-valid-tip {
+  position: absolute;
+  top: 100%;
+  line-height: 1.4;
+}
+
+span.wpcf7-form-control-wrap {
+  display: inline-block;
+  width: 100%;
+}
+
+.wpcf7 div.wpcf7-response-output {
+  width: -webkit-max-content;
+  width: -moz-max-content;
+  width: max-content;
+}

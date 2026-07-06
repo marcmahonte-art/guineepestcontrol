@@ -1,0 +1,22 @@
+PROCESSED on Sat, 12 Oct 2019 12:09:57 +0000
+/wp-content/plugins/woocommerce/assets/css/woocommerce.css
+/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css
+/wp-content/plugins/elementor/assets/lib/animations/animations.min.css
+/wp-content/plugins/elementor/assets/css/frontend.min.css
+/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css
+/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css
+/wp-content/themes/bugster/css/font-face/Assistant/stylesheet.css
+/wp-content/themes/bugster/css/font-face/D-DIN/stylesheet.css
+/wp-content/themes/bugster/css/font-icons/css/fontello.css
+/wp-content/themes/bugster/style.css
+/wp-content/themes/bugster/plugins/strong-testimonials/strong-testimonials.css
+/wp-content/themes/bugster/plugins/strong-testimonials/strong-testimonials-responsive.css
+/wp-content/themes/bugster/css/__plugins.css
+/wp-content/themes/bugster/css/__custom.css
+/wp-content/themes/bugster/css/__colors-default.css
+/wp-content/themes/bugster/css/__colors-dark.css
+/wp-includes/js/mediaelement/mediaelementplayer-legacy.min.css
+/wp-includes/js/mediaelement/wp-mediaelement.min.css
+/wp-content/plugins/trx_addons/css/__responsive.css
+/wp-content/themes/bugster/css/__responsive.css
+PROCESSED from http://bugster.themerex.net/

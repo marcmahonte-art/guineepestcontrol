@@ -1,0 +1,6 @@
+PROCESSED on Sat, 12 Oct 2019 12:09:58 +0000
+/wp-content/plugins/strong-testimonials/templates/modern/content.css
+/wp-content/plugins/strong-testimonials/public/fonts/font-awesome-4.6.3/css/font-awesome.min.css
+/wp-content/plugins/strong-testimonials/public/css/rating-display.css
+/wp-content/plugins/strong-testimonials/public/css/columns.css
+PROCESSED from http://bugster.themerex.net/
